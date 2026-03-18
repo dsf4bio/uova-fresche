@@ -366,7 +366,7 @@ body.modal-open {
   </section>
 
   <section class="prices">
-    <p>🥚 Gallina: <strong>0.35€</strong> &nbsp; | &nbsp; 🦆 Papera: <strong>0.45€</strong></p>
+    <p>🥚 Gallina: <strong>0.45€</strong> &nbsp; | &nbsp; 🦆 Papera: <strong>0.55€</strong></p>
   </section>
 
   <div class="cta">
@@ -479,8 +479,8 @@ body.modal-open {
     const p = +paperaRange.value;
     gallinaQty.textContent = g;
     paperaQty.textContent = p;
-    const gTot = g * 0.35;
-    const pTot = p * 0.45;
+    const gTot = g * 0.45;
+    const pTot = p * 0.55;
     totalGallina.textContent = gTot.toFixed(2) + '€';
     totalPapera.textContent = pTot.toFixed(2) + '€';
     totalOrdine.textContent = (gTot + pTot).toFixed(2) + '€';
@@ -502,7 +502,7 @@ body.modal-open {
       return;
     }
 
-    const total = (g * 0.35 + p * 0.45).toFixed(2);
+    const total = (g * 0.45 + p * 0.55).toFixed(2);
     const modeText = mode === "domicilio"
       ? `🏠 *Consegna a domicilio*%0A📍 Indirizzo: ${address}`
       : `🤝 *Ritiro a mano*`;
